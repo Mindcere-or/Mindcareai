@@ -1,0 +1,2 @@
+# Mindcareai
+Alzaimer detection project
